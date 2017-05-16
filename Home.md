@@ -15,7 +15,7 @@ For **music**, your group will use the Spotify API to create a website that allo
 For **movies**, your group will use a third-party Netflix API to create a website that allows users to search for metadata for movies and TV shows in Netflix's catalog.
 
 ## Get Started
-Ready to dive in? Check out our project overview page [here](http://google.com). 
+Ready to dive in? Check out our project overview page [[here|Project Overview]]. 
 
 ## Important Notes
 A few things to keep in mind when choosing this final project:
