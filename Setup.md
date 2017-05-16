@@ -27,7 +27,7 @@ All team members should install the following software on their computer. Make s
     git clone https://github.com/eecs183/Music_or_Movies_<##>_repository.git
     ```
    where `<##>` is the number of your group's repository.
-**Be sure to clone your group's repository, NOT the WebScheduler starter code one!**
+**Be sure to clone your group's repository, NOT the Music-or-Movies starter code one!**
 3. Enter the directory where you cloned the repository: 
 
     ```
@@ -71,7 +71,7 @@ All of your team members should go to [Heroku](http://www.heroku.com) and sign u
     ```
 
 5. Copy the URL from the previous step, paste it into a new tab. You should see your website.
-6. Press the "access" tab at top. Press edit. Add the email addresses of all your teammates. Also add the email **183web-sched@umich.edu**. This is how we will verify that you have not modified your website after deadlines. **If you do not share your website with us by the core deadline, you will receive a 0 for your deployed site. Do not forget this step!** *Make sure you press save*, otherwise all added members will be lost.
+6. Press the "access" tab at top. Press edit. Add the email addresses of all your teammates. Also add the email **{SOME EMAIL}**. This is how we will verify that you have not modified your website after deadlines. **If you do not share your website with us by the core deadline, you will receive a 0 for your deployed site. Do not forget this step!** *Make sure you press save*, otherwise all added members will be lost.
 
 
 ### Now What?
