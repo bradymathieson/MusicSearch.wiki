@@ -2,6 +2,9 @@
 - [Flask quickstart](http://flask.pocoo.org/docs/0.10/quickstart/)
 
 # Glossary
+## `import` command
+In C++, if we want to include another file, we use `#include "filename.cpp"`. We have used this previously to include header files. In Python, we can accomplish this by using the `import` command, as long as the file is in the same directory. This file is *imported* by `run.py`, and thus is ran.
+
 ## Routes
 What is a *route*? Essentially, Flask uses routes to specify one page versus another. Every URL starts with a base URL (`http://localhost:5000/` if running your website locally, and `http://your-website-name.herokuapp.com/` if you are running your Heroku website), and you will create new page types by appending on the end of this URL. For the rest of this page, we will use `BASE_URL` to refer to either, and you will insert whichever URL you need (either local or Heroku).
 
