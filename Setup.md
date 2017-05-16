@@ -50,22 +50,3 @@ All team members should install the following software on their computer. Make s
 
 **Success!** At this point, you should have a working website you can start to work on. If you run into problems, post on Piazza in the `music-or-movies` folder or visit our office hours.
 
-## Explanation Of Starter Files
-
-Here are the files and directories you will be editing:
-* **/controllers** - The files in this folder contain the logic for each page of your website (one file per page). In here, you provide the logic for how to render the HTML for each path.
-* **views.py** - This file imports all of the pages of the website, held in the `/controllers` directory.
-* **templates/base.html** - This file is the basic HTML template for your website. Other templates will add onto it.
-* **templates/index.html** - This page is used as the template for the index page of the website. It extends the `base.html` page. It is used in the files within `/controllers` as a template. It includes examples of the Jinja markup, including `if` statements and `for` loops.
-
-and here are files you will not editing, but should know what they are used for:
-* **.gitignore** - there are certain files we don't want "checked-in" to our git repository, such as those which vary computer to computer. This file contains a list of which files we want to ignore. See git documentation for more info.
-* **Procfile** - this file tells Heroku how it should run your website. See [here](https://devcenter.heroku.com/articles/procfile) for details.
-* **README.md** - contains general information about your project.
-* **app.py** - this is the core of your application. It includes the `app` object, which is used by Flask to run your website. If you need to add additional configuration variables, it is recommended that you do so here.
-* **requirements.txt** - This file contains a list of packages and their versions that your project depends on. If you wish to add a new package to your project, you should install it using Pip, then update the requirements file by doing: `pip freeze > requirements.txt`
-* **run.py** - This file includes a main to run your program locally.
-
-## Next Steps
-
-Now you have a working website! You should continue through the project overview page.
