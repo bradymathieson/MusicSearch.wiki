@@ -1,3 +1,7 @@
+# Useful Links
+- [Flask quickstart](http://flask.pocoo.org/docs/0.10/quickstart/)
+
+# Glossary
 ## Routes
 What is a *route*? Essentially, Flask uses routes to specify one page versus another. Every URL starts with a base URL (`http://localhost:5000/` if running your website locally, and `http://your-website-name.herokuapp.com/` if you are running your Heroku website), and you will create new page types by appending on the end of this URL. For the rest of this page, we will use `BASE_URL` to refer to either, and you will insert whichever URL you need (either local or Heroku).
 
