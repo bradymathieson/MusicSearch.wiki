@@ -1,4 +1,4 @@
-Welcome to the nitty-gritty of the project! On this page, we will try to concisely describe all the moving parts on this project, and how they all work together to get your starter code working.
+Welcome to the nitty-gritty of the project! On this page, we will try to concisely describe all the moving parts on this project, and how they all work together to get your starter code working. We will reference the [[glossary|Glossary]], so make sure you are acquainted with it.
 
 ## When you enter `python run.py`...
 Just like C++, when you run your website using `python run.py`, you are running a Python file. This is a unique file though-- it begins running and **does not terminate** until you manually shut down your website. In other words, this is the file that is running your website. However, it uses many other files to accomplish this. Here is an overview of the different files and languages that are used to accomplish this:
@@ -21,7 +21,9 @@ Remember how we can only import files in Python that are in the same directory? 
 There are instructions in this file on how to edit this file. You will make additions as you create new routes for your website. Let's jump into the `/controllers` now to take a closer look at routing.
 
 ### `/controllers`
-Your `/controllers` directory will contain all of the controllers you need to create your [[routes|Glossary#routes]]. For the sake of this project, we will require that each route is contained in its own Python file, which must be imported in the `views.py` file to be imported into the `run.py` file, so we can run these routes on our Flask object. This means that there are two layers of indirection for the files in this `controllers` directory (pretty cool, huh?).
+Your `/controllers` directory will contain all of the controllers you need to create your [[routes|Glossary#routes]]. 
+
+For the sake of this project, **we will require that each route is contained in its own Python file, which must be imported in the `views.py` file** to be imported into the `run.py` file, so we can run these routes on our Flask object. This means that there are two layers of indirection for the files in this `controllers` directory (pretty cool, huh?). Make sure you are using our convention here with separate files, or expect to lose points on the core.
 
 ## The Other Files
 Here are files you will not editing, but should know what they are used for:
