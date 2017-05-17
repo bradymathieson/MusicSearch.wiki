@@ -28,7 +28,7 @@ For the sake of this project, **we will require that each route is contained in 
 You will notice that the example route ends with a call to `render_template`. This is how we return the HTML code that will be rendered in the web browser. The templates must be stored in the `/templates` directory, so let's move onto there.
 
 ### `/templates`
-Now, we are using HTML. In particular, we are using a supercharged HTML which has the ability to incorporate Jinja templating. The glossary has explanations on what all of this means.
+Now, we are using [[HTML|Glossary#HTML]]. In particular, we are using a supercharged HTML which has the ability to incorporate [[Jinja templating|Glossary#jinja-templating]]. The glossary has explanations on what all of this means.
 
 This directory contains a `base.html` which includes the base of the template, and an `index.html` which contains the code for the homepage of your website. Make sure to edit both when you need to. Whenever you create a new route, you will most likely have a new template that will need to be rendered for this specific route. That would go into this folder as a separate HTML file.
 
