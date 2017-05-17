@@ -4,9 +4,7 @@ Welcome to the nitty-gritty of the project! On this page, we will try to concise
 Just like C++, when you run your website using `python run.py`, you are running a Python file. This is a unique file though-- it begins running and **does not terminate** until you manually shut down your website. In other words, this is the file that is running your website. However, it uses many other files to accomplish this. Here is an overview of the different files and languages that are used to accomplish this:
 
 ### `app.py`
-`app.py` is responsible for creating a Flask website object and then [[importing|Glossary#import-command]] it to `run.py` to be used. You may be wondering: what is Flask?
-
-**Flask** is a python library that is used to run websites. [Here](http://flask.pocoo.org/docs/0.10/quickstart/) is great resource to get started. Focus primarily on "Routing" all the way down to, and including, "URL Building". You should recognize other code on this page from the starter code, and by the end of this page, you should be well versed in how it works!
+`app.py` is responsible for creating a [[Flask|Glossary#flask]] website object and then [[importing|Glossary#import-command]] it to `run.py` to be used. These terms, and many others, are introduced in the [[glossary|Glossary]], so head there if you are confused.
 
 To create a Flask website, we must create a Flask object. In our starter code, we named it `app`, and called the `Flask(...)` constructor to create the object. Do not worry too much about the `__name__`, and let's continue forward.
 
