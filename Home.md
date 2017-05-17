@@ -21,7 +21,3 @@ Ready to dive in? Check out our project overview page [[here|Project Overview]].
 A few things to keep in mind when choosing this final project:
 - A bulk of this project will involve debugging Python. With your knowledge of C++, this should not be too much of a challenge, but make sure to keep attending lecture after Exam 2 for instructions regarding Python!
 - As with all final projects, *a bulk of what you will learn on this project will be self taught*. Let me repeat this in bold: **you will be required to teach yourself the basics of web development independently, with some tips and tricks we will give you to get started**. Don't fret! Most people working in web development in today's tech age have far less knowledge than you do regarding programming, so this will not be nearly as daunting as it sounds. But be prepared-- office hours are *not* an excuse to not be independently researching information on your own. We are completely in our right to reject questions on the very basics of HTML and CSS if we feel you have not attempted to use the internet to find your answer first. This goes for Piazza as well!
-
-To make:
-- glossary 
-
