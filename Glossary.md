@@ -9,6 +9,13 @@ CSS stands for **C**ascading **S**tyle **S**heets, and is essentially the design
 ## Debug Flag
 The `debug` variable when running a Flask object simply allows the version of the site running in this shell to update whenever you save any files that would affect the running of the website. This includes any files that are imported in `run.py`. We set this to True in the starter code; please keep it this way. Otherwise, you will need to constantly kill and restart the website whenever you make any changes! Talk about tedious.
 
+## Flask
+Flask is a Python library that is used to run websites. [Here](http://flask.pocoo.org/docs/0.10/quickstart/) is great resource to get started. Focus primarily on "Routing" all the way down to, and including, "URL Building". You should recognize other code on this page from the starter code, and by the end of this page, you should be well versed in how it works!
+
+To create a Flask website, we must create a Flask object, and then run this object with the `.run()` command. This function will **never return**; the only way to stop running our Flask website is to manually shut down the website by hitting Ctrl-C in the shell window (as you would quit any Python program).
+
+Remember: our website is *useless* without routes, as our website has no content to actually show to any user, or any indication of the URLs that would be needed to show content. More info on what a route is can be found in the glossary or later down on the [[starter code overview|Starter Code Overview]] page.
+
 ## HTML
 HTML stands for **H**yper**T**ext **M**arkup **L**anguage, and is essentially the structure of webpage. Every webpage needs *content*, or the body of what we want to display. HTML is concerned with the content, and less so with how the content explicitly *looks* on a page (this is provided by CSS). For a fantastic tutorial on HTML and how to fit it with CSS, please complete the first 5 chapters of the Codecademy course on HTML/CSS, whose start is [here](https://www.codecademy.com/learn/learn-html-css).
 
