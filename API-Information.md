@@ -1,0 +1,102 @@
+# What is an API?
+A large part of this project will revolve around the concept of an API (Application Program Interface). Before we can explain what an API is, and how to use one, it is essential to understand a very general overview of how we exchange information over the internet.
+
+## Request-Response Cycle
+Any transfer of data over the internet uses a protocol known as the **request-response cycle**. To explain this, first we will relate to this to real life.
+
+As humans, we are curious creatures. We spend a lot of our time curious about information, and going through an algorithm to obtain our answers. A very simple way we retrieve information is by asking questions. If friend A asks friend B what time it is, friend A would hope to receive an answer. Thus, friend A *requested* some data with a question ("What time is it?"), and friend B *responded* with the data that was requested.
+
+This simple concept is how the internet works as well! When you log onto Google, your computer is *requesting* the code for the homepage for Google, and some server *responds* with the code that the browser will use to render the webpage.
+
+## GET requests
+To slightly complicate this model, there are various types of requests and responses. Luckily for you, this project only concerns one type of request: the GET request. We use this type of request to simply GET information from a server. We are not modifying any [[database|Glossary#databases]] information with our query-- we are simply requesting information that is already present in the database.
+
+## How to Submit a Request
+We have written a function for you to submit a GET request: `get_data(extension)`. Each project option (music or movies) has its own `get_data` function, so make sure you are using the correct one! You can change which version you are using by importing the other API Python file on line 3 of `index.py` (and all other subsequent routing files you will be creating), `music_api` or `movie_api`.
+
+We query an API using some URL that the API has set to give you a certain piece of information. For instance, enter the following into your web browser and hit enter:
+```
+https://api.spotify.com/v1/tracks/6n36I6V2WU3J4wwBMqYDNk
+```
+
+What you get back isn't pretty, but it's incredibly useful:
+```
+{
+  "album" : {
+    "album_type" : "single",
+    "artists" : [ {
+      "external_urls" : {
+        "spotify" : "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+      },
+      "href" : "https://api.spotify.com/v1/artists/6jJ0s89eD6GaHleKKya26X",
+      "id" : "6jJ0s89eD6GaHleKKya26X",
+      "name" : "Katy Perry",
+      "type" : "artist",
+      "uri" : "spotify:artist:6jJ0s89eD6GaHleKKya26X"
+    } ],
+    "available_markets" : [ "CA", "MX", "US" ],
+    "external_urls" : {
+      "spotify" : "https://open.spotify.com/album/6xcRMw5N8hvBLXqIt4Nrj9"
+    },
+    "href" : "https://api.spotify.com/v1/albums/6xcRMw5N8hvBLXqIt4Nrj9",
+    "id" : "6xcRMw5N8hvBLXqIt4Nrj9",
+    "images" : [ {
+      "height" : 640,
+      "url" : "https://i.scdn.co/image/9898766ddfbfcca7bd182ea0f223c4eecb59dbf3",
+      "width" : 640
+    }, {
+      "height" : 300,
+      "url" : "https://i.scdn.co/image/b1956c3d12eaf036a76713554ed93edba8d0355b",
+      "width" : 300
+    }, {
+      "height" : 64,
+      "url" : "https://i.scdn.co/image/4f979155e9dd5a7d337e3ac378c5794264706fa3",
+      "width" : 64
+    } ],
+    "name" : "Bon Appétit",
+    "type" : "album",
+    "uri" : "spotify:album:6xcRMw5N8hvBLXqIt4Nrj9"
+  },
+  "artists" : [ {
+    "external_urls" : {
+      "spotify" : "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X"
+    },
+    "href" : "https://api.spotify.com/v1/artists/6jJ0s89eD6GaHleKKya26X",
+    "id" : "6jJ0s89eD6GaHleKKya26X",
+    "name" : "Katy Perry",
+    "type" : "artist",
+    "uri" : "spotify:artist:6jJ0s89eD6GaHleKKya26X"
+  }, {
+    "external_urls" : {
+      "spotify" : "https://open.spotify.com/artist/6oMuImdp5ZcFhWP0ESe6mG"
+    },
+    "href" : "https://api.spotify.com/v1/artists/6oMuImdp5ZcFhWP0ESe6mG",
+    "id" : "6oMuImdp5ZcFhWP0ESe6mG",
+    "name" : "Migos",
+    "type" : "artist",
+    "uri" : "spotify:artist:6oMuImdp5ZcFhWP0ESe6mG"
+  } ],
+  "available_markets" : [ "CA", "MX", "US" ],
+  "disc_number" : 1,
+  "duration_ms" : 227292,
+  "explicit" : false,
+  "external_ids" : {
+    "isrc" : "USUM71702488"
+  },
+  "external_urls" : {
+    "spotify" : "https://open.spotify.com/track/6n36I6V2WU3J4wwBMqYDNk"
+  },
+  "href" : "https://api.spotify.com/v1/tracks/6n36I6V2WU3J4wwBMqYDNk",
+  "id" : "6n36I6V2WU3J4wwBMqYDNk",
+  "name" : "Bon Appétit",
+  "popularity" : 81,
+  "preview_url" : null,
+  "track_number" : 1,
+  "type" : "track",
+  "uri" : "spotify:track:6n36I6V2WU3J4wwBMqYDNk"
+}
+```
+
+If you look closely, this looks like a Python dictionary! And inside, you can make out that this is the data about a specific Spotify track (more specifically, "Bon Appétit" by Katy Perry). This data was generated by submitting a GET request to the URL, with the knowledge that Bon Appétit's track ID is `6n36I6V2WU3J4wwBMqYDNk`.
+
+So, what is an API? Essentially, web services often provide a way for anybody to query information from their database to make web apps. We do not work at Spotify, and thus cannot directly look into their databases... but instead, they provide a way for us to get a glance of what information they want us to be able to access by using an API.
